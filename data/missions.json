@@ -1,0 +1,20 @@
+[
+  {
+    "id": "artemis",
+    "name": "Artemis",
+    "status": "active",
+    "phase": "lunar-orbit",
+    "progress": 72,
+    "source": "local-seed",
+    "updatedAt": "2026-08-19T00:00:00.000Z"
+  },
+  {
+    "id": "perseverance",
+    "name": "Perseverance",
+    "status": "active",
+    "phase": "surface-science",
+    "progress": 64,
+    "source": "local-seed",
+    "updatedAt": "2026-08-19T00:00:00.000Z"
+  }
+]
